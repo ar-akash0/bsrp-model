@@ -1,0 +1,20 @@
+; =========================================================================
+; BENGAL STATE ROLEPLAY (BSRP) - OPEN.MP ARTWORK / CUSTOM MODELS CONFIG
+; =========================================================================
+; Syntax for Skins:
+;   AddCharModel(baseid, newid, "dffname.dff", "txdname.txd");
+;
+; Syntax for Objects:
+;   AddSimpleModel(virtualworld, baseid, newid, "dffname.dff", "txdname.txd");
+;   (Note: newid for objects must be negative, e.g. -1001)
+; =========================================================================
+
+; --- Police Department Custom Skins Pack ---
+AddCharModel(280, 20001, "lapd1.dff", "lapd1.txd");
+AddCharModel(281, 20002, "sfpd1.dff", "sfpd1.txd");
+AddCharModel(285, 20003, "swat.dff", "swat.txd");
+AddCharModel(266, 20004, "pulaski.dff", "pulaski.txd");
+AddCharModel(267, 20005, "hern.dff", "hern.txd");
+AddCharModel(265, 20006, "tenpen.dff", "tenpen.txd");
+AddCharModel(306, 20007, "vbfycpd.dff", "vbfycpd.txd");
+AddCharModel(307, 20008, "wfyclpd.dff", "wfyclpd.txd");
