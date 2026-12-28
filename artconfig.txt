@@ -8,3 +8,6 @@
 ;   AddSimpleModel(virtualworld, baseid, newid, "dffname.dff", "txdname.txd");
 ;   (Note: newid for objects must be negative, e.g. -1001)
 ; =========================================================================
+
+; --- Bangladesh Police (DMP) Custom Uniform ---
+AddCharModel(280, 20001, "bd_police.dff", "bd_police.txd");
