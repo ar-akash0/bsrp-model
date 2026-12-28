@@ -9,5 +9,6 @@
 ;   (Note: newid for objects must be negative, e.g. -1001)
 ; =========================================================================
 
-; --- Bangladesh Police (DMP) Custom Uniform ---
+; --- Bangladesh Police (DMP) Custom Uniforms ---
 AddCharModel(280, 20001, "bd_police.dff", "bd_police.txd");
+AddCharModel(267, 20004, "bd_asi.dff", "bd_asi.txd");
