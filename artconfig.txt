@@ -28,3 +28,8 @@ AddCharModel(286, 20013, "bd_pol_13.dff", "bd_pol_13.txd");
 AddSimpleModel(-1, 19142, -2001, "bd_vest_police.dff", "bd_vest_police.txd");
 AddSimpleModel(-1, 19142, -2002, "bd_vest_dmp.dff", "bd_vest_dmp.txd");
 AddSimpleModel(-1, 19142, -2003, "bd_vest_rab.dff", "bd_vest_rab.txd");
+
+; --- Bangladesh Police Checkpost Barricade & Caps (-2004 to -2006) ---
+AddSimpleModel(-1, 1459, -2004, "bd_barricade.dff", "bd_barricade.txd");
+AddSimpleModel(-1, 18636, -2005, "bd_cap_police.dff", "bd_cap_police.txd");
+AddSimpleModel(-1, 18921, -2006, "bd_cap_rab.dff", "bd_cap_rab.txd");
