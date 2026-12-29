@@ -9,6 +9,17 @@
 ;   (Note: newid for objects must be negative, e.g. -1001)
 ; =========================================================================
 
-; --- Bangladesh Police (DMP) Custom Uniforms ---
-AddCharModel(280, 20001, "bd_police.dff", "bd_police.txd");
-AddCharModel(267, 20004, "bd_asi.dff", "bd_asi.txd");
+; --- Bangladesh Police Custom Uniforms (13 Ranks: 20001 - 20013) ---
+AddCharModel(280, 20001, "bd_pol_01.dff", "bd_pol_01.txd"); ; 01 Recruit
+AddCharModel(282, 20002, "bd_pol_02.dff", "bd_pol_02.txd"); ; 02 Constable
+AddCharModel(281, 20003, "bd_pol_03.dff", "bd_pol_03.txd"); ; 03 Nayek
+AddCharModel(267, 20004, "bd_pol_04.dff", "bd_pol_04.txd"); ; 04 ASI
+AddCharModel(266, 20005, "bd_pol_05.dff", "bd_pol_05.txd"); ; 05 SI
+AddCharModel(265, 20006, "bd_pol_06.dff", "bd_pol_06.txd"); ; 06 Inspector
+AddCharModel(280, 20007, "bd_pol_07.dff", "bd_pol_07.txd"); ; 07 ADSP
+AddCharModel(282, 20008, "bd_pol_08.dff", "bd_pol_08.txd"); ; 08 ASP
+AddCharModel(284, 20009, "bd_pol_09.dff", "bd_pol_09.txd"); ; 09 SP
+AddCharModel(285, 20010, "bd_pol_10.dff", "bd_pol_10.txd"); ; 10 DIG
+AddCharModel(287, 20011, "bd_pol_11.dff", "bd_pol_11.txd"); ; 11 A.IGP
+AddCharModel(286, 20012, "bd_pol_12.dff", "bd_pol_12.txd"); ; 12 IGP
+AddCharModel(286, 20013, "bd_pol_13.dff", "bd_pol_13.txd"); ; 13 PCG
