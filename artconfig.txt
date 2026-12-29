@@ -23,3 +23,8 @@ AddCharModel(285, 20010, "bd_pol_10.dff", "bd_pol_10.txd");
 AddCharModel(287, 20011, "bd_pol_11.dff", "bd_pol_11.txd");
 AddCharModel(286, 20012, "bd_pol_12.dff", "bd_pol_12.txd");
 AddCharModel(286, 20013, "bd_pol_13.dff", "bd_pol_13.txd");
+
+; --- Bangladesh Police Custom Tactical Vests (-2001 to -2003) ---
+AddSimpleModel(-1, 19142, -2001, "bd_vest_police.dff", "bd_vest_police.txd");
+AddSimpleModel(-1, 19142, -2002, "bd_vest_dmp.dff", "bd_vest_dmp.txd");
+AddSimpleModel(-1, 19142, -2003, "bd_vest_rab.dff", "bd_vest_rab.txd");
